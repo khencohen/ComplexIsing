@@ -88,6 +88,13 @@ produces histograms of the achieved minimum energies under `ps_res/`.
 
 ---
 
+### Experiments under the validation/test protocol
+
+The folder `experiments/` contains a batched re-implementation of the same solvers, the scripts for the
+schedule selection on validation instances, the reference solvers (simulated annealing at matched wall-clock
+and SCIP) and the result files behind the tables and figures of the paper.
+See `experiments/README.md` for the command that reproduces each item.
+
 ## Requirements
 
 The code is pure Python and depends on:
